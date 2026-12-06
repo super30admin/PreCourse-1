@@ -1,3 +1,10 @@
+  # Time complexity of each of the operation
+  # push: O(1)
+  # pop: O(1)
+
+  # Space complexity of each of the operation
+  # push: O(1)
+  # pop: O(1)
 
 class Node:
     def __init__(self, data):
