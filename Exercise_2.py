@@ -1,3 +1,10 @@
+  # Time complexity of each of the operation
+  # push: O(1)
+  # pop: O(1)
+
+  # Space complexity of each of the operation
+  # push: O(1)
+  # pop: O(1)
 
 class Node:
     def __init__(self, data):
@@ -6,10 +13,22 @@ class Node:
  
 class Stack:
     def __init__(self):
+        self.head = None
         
     def push(self, data):
+        newNode = Node(data)
+        newNode.next = self.head
+        self.head = newNode
         
     def pop(self):
+        if self.head is None:
+            return None
+        #saved the node to be popped
+        node_popped = self.head
+        #moves pointer to last node
+        self.head = self.head.next
+        #now the top node is disconnected from rest of the stack.
+        return node_popped.data
         
 a_stack = Stack()
 while True:
